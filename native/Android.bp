@@ -54,7 +54,6 @@ cc_library_shared {
     srcs: [
         "AxionFxEffect.cpp",
         ":axionfx_engine_srcs",
-        ":effectCommonFile",
     ],
 
     static_libs: [
@@ -68,6 +67,7 @@ cc_library_shared {
 
     visibility: [
         "//hardware/interfaces/audio/aidl/default:__subpackages__",
+        "//packages/apps/AxionFx:__subpackages__",
     ],
 
     vendor: true,
